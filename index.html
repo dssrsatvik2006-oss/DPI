@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Based Fraud Detection System - Digital Lending</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Fraud Detection</h2>
+                <p>Digital Lending Platform</p>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-item active" data-page="dashboard">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="pages/users.html" class="nav-item" data-page="users">
+                    <span class="icon">👥</span>
+                    <span>Users</span>
+                </a>
+                <a href="pages/ekyc.html" class="nav-item" data-page="ekyc">
+                    <span class="icon">📋</span>
+                    <span>eKYC Verification</span>
+                </a>
+                <a href="pages/sessions.html" class="nav-item" data-page="sessions">
+                    <span class="icon">🔐</span>
+                    <span>SSO Sessions</span>
+                </a>
+                <a href="pages/transactions.html" class="nav-item" data-page="transactions">
+                    <span class="icon">💳</span>
+                    <span>Transactions</span>
+                </a>
+                <a href="pages/fraud-analysis.html" class="nav-item" data-page="fraud">
+                    <span class="icon">⚠️</span>
+                    <span>Fraud Analysis</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <p>Academic Project 2026</p>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Navigation -->
+            <header class="top-nav">
+                <div class="nav-left">
+                    <h1>AI-Based Fraud Detection System</h1>
+                </div>
+                <div class="nav-right">
+                    <span class="username">Admin Panel</span>
+                </div>
+            </header>
+            
+            <!-- Dashboard Content -->
+            <section class="content">
+                <!-- Statistics Cards -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon users-icon">👥</div>
+                        <div class="stat-content">
+                            <h3>Total Users</h3>
+                            <p class="stat-value" id="totalUsers">0</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon verified-icon">✓</div>
+                        <div class="stat-content">
+                            <h3>Verified KYC</h3>
+                            <p class="stat-value" id="verifiedKyc">0</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon suspicious-icon">⚠️</div>
+                        <div class="stat-content">
+                            <h3>Suspicious Sessions</h3>
+                            <p class="stat-value" id="suspiciousSessions">0</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon transactions-icon">💳</div>
+                        <div class="stat-content">
+                            <h3>Total Transactions</h3>
+                            <p class="stat-value" id="totalTransactions">0</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon high-risk-icon">🔴</div>
+                        <div class="stat-content">
+                            <h3>High-Risk Apps</h3>
+                            <p class="stat-value" id="highRiskApps">0</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon score-icon">📈</div>
+                        <div class="stat-content">
+                            <h3>Avg Fraud Score</h3>
+                            <p class="stat-value" id="avgFraudScore">0</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Risk Distribution -->
+                <div class="section-container">
+                    <h2>Risk Distribution</h2>
+                    <div class="risk-distribution">
+                        <div class="risk-badge low-risk">
+                            <span class="risk-count" id="riskLowCount">0</span>
+                            <span class="risk-label">LOW RISK</span>
+                        </div>
+                        <div class="risk-badge medium-risk">
+                            <span class="risk-count" id="riskMediumCount">0</span>
+                            <span class="risk-label">MEDIUM RISK</span>
+                        </div>
+                        <div class="risk-badge high-risk">
+                            <span class="risk-count" id="riskHighCount">0</span>
+                            <span class="risk-label">HIGH RISK</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recent Activities Table -->
+                <div class="section-container">
+                    <h2>Recent Fraud Analysis</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Email</th>
+                                <th>KYC Status</th>
+                                <th>Fraud Score</th>
+                                <th>Risk Level</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recentAnalysisTable">
+                            <tr>
+                                <td colspan="6" style="text-align: center; padding: 20px; color: #999;">Loading data...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="js/app.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

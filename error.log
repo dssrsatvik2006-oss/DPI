@@ -1,0 +1,12 @@
+[16-Aug-2026 10:57:32 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'digital_lending_fraud' in C:\xampp\htdocs\digital-lending-fraud\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\digital-lending-fraud\config\database.php(10): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'digital_lending...')
+#1 C:\xampp\htdocs\digital-lending-fraud\api\users\create.php(10): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\digital-lending-fraud\config\database.php on line 10
+[16-Aug-2026 11:01:19 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'digital_lending_fraud' in C:\xampp\htdocs\digital-lending-fraud\config\database.php:10
+Stack trace:
+#0 C:\xampp\htdocs\digital-lending-fraud\config\database.php(10): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'digital_lending...')
+#1 C:\xampp\htdocs\digital-lending-fraud\api\users\create.php(10): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\digital-lending-fraud\config\database.php on line 10
